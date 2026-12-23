@@ -1,10 +1,10 @@
 <div>
-   <h1>Hey there, it's me Rachit Katiyar🍭 </h1>
+   <h1>Hey there, it's me Rachit Katiyar </h1>
 </div>
 
-- 4th year Undergraduate at VNIT, Nagpur.
-- I enjoy editing and graphic designing.
-- I have a keen interest in coding and learning new skills.
+- Ex-Reliance Industries
+- Ex Intern - Prepfully
+- VNIT, Nagpur
 <img src="https://imgur.com/osDsJrs.gif" height=400  width=600>
 
 ### My Social Media Handles
